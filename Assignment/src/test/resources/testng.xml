@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Dream Portal Test Suite" verbose="2" parallel="false">
+
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+        <listener class-name="com.dreamportal.utils.TestListener"/>
+    </listeners>
+
+    <test name="Home Page Tests" preserve-order="true">
+        <classes>
+            <class name="com.dreamportal.tests.HomePageTest"/>
+        </classes>
+    </test>
+
+    <test name="Dreams Diary Tests" preserve-order="true">
+        <classes>
+            <class name="com.dreamportal.tests.DreamsDiaryTest"/>
+        </classes>
+    </test>
+
+    <test name="Dreams Total Tests" preserve-order="true">
+        <classes>
+            <class name="com.dreamportal.tests.DreamsTotalTest"/>
+        </classes>
+    </test>
+
+    <test name="AI Validation Tests" preserve-order="true">
+        <classes>
+            <class name="com.dreamportal.tests.AIDreamValidationTest"/>
+        </classes>
+    </test>
+
+</suite>

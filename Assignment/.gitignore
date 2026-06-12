@@ -1,0 +1,31 @@
+# Maven
+target/
+.mvn/
+mvnw
+mvnw.cmd
+
+# IDE files
+.idea/
+*.iml
+*.iws
+*.ipr
+.eclipse/
+.settings/
+.project
+.classpath
+
+# Test artifacts (not committed — generated during CI)
+screenshots/
+logs/
+allure-results/
+allure-report/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment / Secrets
+# IMPORTANT: Never commit your real API key!
+# config.properties is kept in repo as a template (key = placeholder)
+# Create a local override or use environment variable: OPENAI_API_KEY
